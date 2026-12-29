@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gnutella2 Community</title>
+<meta name="description" content="An independent, unofficial home for three active Gnutella2 projects and an archive of older peer-to-peer code.">
+<link rel="canonical" href="https://gnutella2-community.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Gnutella2 Community">
+<meta property="og:description" content="An independent, unofficial home for three active Gnutella2 projects and an archive of older peer-to-peer code.">
+<meta property="og:url" content="https://gnutella2-community.github.io/">
+<meta property="og:image" content="https://gnutella2-community.github.io/preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#081626">
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjU2IiBoZWlnaHQ9IjEyNTYiIHZpZXdCb3g9IjAgMCAxMjU2IDEyNTYiPjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iZzJibHVlIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjAlIiB5Mj0iMTAwJSI+PHN0b3Agc3RvcC1jb2xvcj0iIzAwQ0RGRSIvPjxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzAzOTdGQyIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9IiMwODE2MjYiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgwIC0xNCkiPjxwYXRoIGZpbGw9IiNGRkZGRkYiIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTM2OCAzNTVINTkyQTQ0IDQ0IDAgMCAxIDYzNiAzOTlWNDQ0QTQ0IDQ0IDAgMCAxIDU5MiA0ODhIMzc4QzI5OSA0ODggMjQzIDU1MCAyNDMgNjM1VjY0NkMyNDMgNzM3IDMwMCA3OTggMzkwIDc5OFE0MzUgNzk4IDQ4MiA3NzVWNzEwSDQwNEEzOSAzOSAwIDAgMSAzNjUgNjcxVjYyOEEzOSAzOSAwIDAgMSA0MDQgNTg5SDY4OEE2MC41IDYwLjUgMCAwIDEgNjg4IDcxMEg2MTdWODUyQzYxNyA4OTAgNTU3IDkyOSA0ODYgOTI5SDM2NEMyMDggOTI5IDk5IDgwNSA5OSA2NDRWNjM1Qzk5IDQ4NCAyMTQgMzU1IDM2OCAzNTVaIi8+PGcgZmlsbD0iIzAzOTdGQyI+PHBhdGggZD0iTTQyNS41IDY0OS41SDY4OCIgc3Ryb2tlPSIjMDM5N0ZDIiBzdHJva2Utd2lkdGg9IjIwIi8+PGNpcmNsZSBjeD0iNDI1LjUiIGN5PSI2NDkuNSIgcj0iMzYuNSIvPjxjaXJjbGUgY3g9IjY4OCIgY3k9IjY0OS41IiByPSIzNi41Ii8+PC9nPgo8cGF0aCBmaWxsPSJ1cmwoI2cyYmx1ZSkiIGQ9Ik02NTQgNTQyQzY1NiA0MzkgNzM1IDM1NSA4NDggMzU1SDkyNUMxMDQ0IDM1NSAxMTI4IDQyOSAxMTI4IDUzN0MxMTI4IDYxNiAxMDgwIDY2MSAxMDA1IDcwOUw4ODMgNzg5SDExMzNBMjQgMjQgMCAwIDEgMTE1NyA4MTNWOTA0QTI0IDI0IDAgMCAxIDExMzMgOTI4SDY0MlY4NTlDNjQyIDc5MSA2OTcgNzUwIDc2NiA3MDVMOTEyIDYxMkM5NjEgNTgwIDk3OSA1NjQgOTc5IDU0MEM5NzkgNTA5IDk1NiA0ODggOTE4IDQ4OEg4NTFDODE1IDQ4OCA3OTMgNTA4IDc5MSA1NDJaIi8+CjwvZz48L3N2Zz4=">
+<style>
+:root{--ink:#081626;--sky:#00CDFE;--line:#d5e0e6;--blue:#005CA4;--faint:#a6bbce;--mono:'SFMono-Regular',Consolas,'Liberation Mono',monospace}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:#f8fafb;font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-underline-offset:.2em}
+.wrap{width:min(1160px,88%);margin:auto}
+.dark{color:white;background:var(--ink)}
+nav,.brand,nav a,.links,.actions,.action,figcaption,.title,.filters,.row,.end{display:flex;align-items:center}
+nav{height:82px;justify-content:space-between;border-bottom:1px solid #ffffff24}
+.brand{font-weight:620;font-size:17px;letter-spacing:-.65px;gap:15px}
+.brand svg{width:53px;height:auto}
+nav a,.action,.row{text-decoration:none}
+.links{gap:32px;font-size:14px;font-weight:550}
+.links a{gap:7px}
+.links a:hover,.textlink:hover{color:var(--sky)}
+.hero{display:grid;grid-template-columns:1fr 1.04fr;align-items:center;gap:2%;padding:48px 0 56px}
+.eyebrow,figcaption,.tag,.count,.index{font:500 12px/1.5 var(--mono);letter-spacing:1.45px;text-transform:uppercase}
+.eyebrow{display:flex;align-items:center;gap:13px;font-weight:600;color:var(--sky)}
+.eyebrow:before{content:"";width:32px;height:2px;background:currentColor}
+h1,h2,p,figure{margin:0}
+h1{font-size:clamp(60px,6.6vw,92px);font-weight:720;letter-spacing:-.052em;line-height:1;margin:22px 0 24px}
+h1 span{display:block;color:var(--sky)}
+@supports (background-clip:text){h1 span{background:linear-gradient(180deg,#00cdfe 20%,#0397fc);background-clip:text;color:transparent}}
+@media(forced-colors:active){h1 span{color:CanvasText}}
+.hero p{font-size:clamp(17px,1.42vw,20px);color:#c4d2df;max-width:455px;letter-spacing:-.02em;line-height:1.55;text-wrap:pretty}
+.actions{gap:24px;margin-top:30px;flex-wrap:wrap}
+.action{background:var(--sky);color:var(--ink);font-weight:650;font-size:15px;line-height:1.3;padding:16px 21px;gap:21px;border-radius:7px}
+.action:hover{background:#B3EBFF}
+.textlink{font-size:14px;font-weight:550}
+figure{min-width:0}
+figure>svg{width:100%;height:auto;display:block}
+figcaption{justify-content:center;gap:22px;color:var(--faint);font-size:11px;letter-spacing:1.2px;margin-top:14px}
+figcaption span{display:flex;align-items:center;gap:9px}
+figcaption span:before{content:"";width:7px;height:7px;border-radius:50%;border:1.5px solid #c6e7ff}
+figcaption span:first-of-type:before{width:4px;height:4px;margin:0 6px;border:0;box-shadow:0 -3.2px #b3ebff,3.2px 0 #0397fc,0 3.2px #00b2ff,-3.2px 0 #00cdfe;outline:1px solid var(--sky);outline-offset:5px}
+section{padding:60px 0;scroll-margin-top:0}
+.title{justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:12px}
+h2{font-size:clamp(32px,3.2vw,44px);line-height:1.2;letter-spacing:-.055em;font-weight:650}
+.filters{gap:5px;flex-wrap:wrap}
+[hidden]{display:none!important}
+button{color:#415267;border:1px solid transparent;background:transparent;padding:8px 14px;border-radius:6px;cursor:pointer;line-height:1.25;font-family:inherit;font-weight:550;font-size:14px}
+button:hover{background:#dcecf9}
+button[aria-pressed=true]{background:var(--ink);color:white}
+:focus-visible{outline:3px solid #1384da;outline-offset:4px}
+.intro{color:#4b6176;margin-bottom:30px}
+.row{border-top:1px solid var(--line);display:grid;grid-template-columns:50px 21% 1fr 110px 24px;gap:16px;padding:24px 8px;line-height:1.45}
+.row:last-child{border-bottom:1px solid var(--line)}
+.row:hover{background:#e5f4ff}
+.row:hover strong{color:var(--blue);text-decoration:underline}
+.index{color:#596e7c;font-size:13px}
+.row strong{font-size:21px;font-weight:640;letter-spacing:-.04em}
+.desc{color:#415267;font-size:15px}
+.tag{color:var(--blue);font-size:11px;letter-spacing:1px;font-weight:bold}
+.row svg{color:var(--blue)}
+.notes{border-top:1px solid var(--line);background:#eaf3fb}
+.notes .wrap{display:grid;grid-template-columns:1fr 1.65fr;gap:6%}
+.notes h2{font-size:32px}
+.notes p{max-width:670px;color:#294358}
+.notes .inline{font-weight:600;color:var(--blue)}
+.notes a:not(.inline){display:inline-block;margin-top:14px;color:var(--blue);font-weight:600}
+.end{justify-content:space-between;gap:1em;padding:28px 0;font-size:14px;color:#45596b}
+.end a{flex:none}
+@media(max-width:940px){
+.hero{grid-template-columns:1fr 1fr;gap:0}
+h1{font-size:6.95vw}
+.actions{gap:16px}.action{font-size:14px;gap:12px;padding:15px}
+.row{grid-template-columns:34px 20% 1fr 85px 20px;gap:12px}
+.row strong{font-size:19px}.desc{font-size:14px}
+figcaption{font-size:10px;gap:14px}
+}
+@media(max-width:760px){
+.wrap{width:89%}nav{height:66px}.brand{gap:10px;font-size:15px}.brand svg{width:42px}
+.links{font-size:13px}.links a:first-child{display:none}
+.hero{grid-template-columns:1fr;gap:30px;padding:44px 0 30px}
+h1{font-size:clamp(46px,13.7vw,80px);margin:19px 0}
+.hero p{max-width:540px;font-size:17px}.eyebrow{font-size:11px}
+figure{width:min(100%,440px);margin:auto}
+figcaption{margin-top:8px}.actions{margin-top:24px}
+section{padding:38px 0}.title{gap:20px}.filters{gap:2px}
+button{font-size:13px;padding:8px 10px}
+.row{grid-template-columns:1fr auto 20px;gap:6px 12px;padding:18px 0}
+.index{display:none}.desc{grid-column:1/4;grid-row:2}.row strong{font-size:19px}
+.intro{font-size:15px;margin-bottom:18px}
+.notes .wrap{grid-template-columns:1fr;gap:15px}
+.notes h2{font-size:27px}.notes p{font-size:15px}
+.end{font-size:13px;align-items:flex-start}
+}
+@media(max-width:375px){.brand{font-size:14px}.links{font-size:12px}.brand svg{width:34px}.actions{flex-wrap:wrap}button{padding:7px}}
+
+@media(max-width:940px){.hero .actions{gap:16px;font-size:14px}.hero .action{padding:13px 12px;gap:8px}.row strong{overflow-wrap:anywhere}}
+@media(max-width:760px){.row strong{font-size:18px}.tag{font-size:10px}.hero .actions{column-gap:18px}.filters{margin-left:-5px}button{min-height:40px}}
+@media(max-width:375px){.hero .actions{font-size:13px;column-gap:14px}.hero .action{font-size:13px}.brand{gap:6px}.links{font-size:12px}figcaption{gap:11px}}
+@media(max-width:350px){.hero .action svg{display:none}.hero .actions{column-gap:12px}.hero .action{padding:12px 9px}}
+@media(forced-colors:active){button[aria-pressed=true]{text-decoration:underline;border-color:ButtonText}}
+h1 span{padding-bottom:.14em;margin-bottom:-.14em}
+.notes p+p{margin-top:16px}
+.projects{display:grid;grid-template-columns:1.25fr 1fr 1fr;margin-top:34px;border-top:3px solid var(--ink)}
+.project{display:flex;flex-direction:column;padding:26px 30px 8px;border-left:1px solid var(--line)}
+.project:first-child{padding-left:0;border-left:0}.project:last-child{padding-right:0}
+.project h3{margin:0 0 10px;font-size:25px;line-height:1.2;font-weight:650;letter-spacing:-.04em}
+.project p{color:#415267;margin-bottom:22px;text-wrap:pretty}
+.go{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:auto}
+.go a{color:var(--blue);font-weight:600;font-size:15px;padding:8px 0}
+.about{margin-top:34px;display:grid;grid-template-columns:1fr 1fr;gap:6%;color:#294358}
+#archive{border-top:1px solid var(--line)}
+@media(max-width:760px){.links a:first-child{display:flex}.links a:nth-child(2){display:none}.links{gap:20px}
+.projects{grid-template-columns:1fr;margin-top:24px}.project,.project:first-child,.project:last-child{padding:22px 0 14px;border-left:0}
+.project+.project{border-top:1px solid var(--line)}.project h3{font-size:22px}.project p{margin-bottom:10px}
+.about{grid-template-columns:1fr;gap:14px;margin-top:20px;font-size:15px}}
+</style>
+</head>
+<body id="top">
+<div class="dark">
+<nav class="wrap" aria-label="Main">
+<a class="brand" href="#top"><svg viewBox="99 355 1058 574" aria-hidden="true"><defs><linearGradient id="g2blue" x1="0%" y1="0%" x2="0%" y2="100%"><stop stop-color="#00CDFE"/><stop offset="100%" stop-color="#0397FC"/></linearGradient></defs><path fill="#FFFFFF" fill-rule="evenodd" d="M368 355H592A44 44 0 0 1 636 399V444A44 44 0 0 1 592 488H378C299 488 243 550 243 635V646C243 737 300 798 390 798Q435 798 482 775V710H404A39 39 0 0 1 365 671V628A39 39 0 0 1 404 589H688A60.5 60.5 0 0 1 688 710H617V852C617 890 557 929 486 929H364C208 929 99 805 99 644V635C99 484 214 355 368 355Z"/><g fill="#0397FC"><path d="M425.5 649.5H688" stroke="#0397FC" stroke-width="20"/><circle cx="425.5" cy="649.5" r="36.5"/><circle cx="688" cy="649.5" r="36.5"/></g>
+<path fill="url(#g2blue)" d="M654 542C656 439 735 355 848 355H925C1044 355 1128 429 1128 537C1128 616 1080 661 1005 709L883 789H1133A24 24 0 0 1 1157 813V904A24 24 0 0 1 1133 928H642V859C642 791 697 750 766 705L912 612C961 580 979 564 979 540C979 509 956 488 918 488H851C815 488 793 508 791 542Z"/>
+</svg>Gnutella2 Community</a>
+<div class="links"><a href="#projects">Projects</a><a href="#archive">Archive</a><a href="https://github.com/gnutella2-community">GitHub <svg aria-hidden="true" width="18" height="18" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.8" fill="none"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div>
+</nav>
+</div>
+<main>
+<div class="dark">
+<div class="wrap hero">
+<div>
+<div class="eyebrow">Independent and unofficial</div>
+<h1>Gnutella2 <span>Community</span></h1>
+<p>Three active projects for the Gnutella2 (G2) peer-to-peer network, and an archive of the older code around it.</p>
+<div class="actions"><a class="action" href="#projects">See the projects <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M10 2v15m-6-6 6 6 6-6"/></svg></a><a class="textlink" href="#archive">Browse the archive</a></div>
+</div>
+<figure>
+<svg viewBox="0 0 640 460" role="img" aria-label="Illustration of the G2 network. Five interconnected hubs serve smaller leaf nodes."><defs><pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#89c3db" opacity=".27"/></pattern><radialGradient id="tint"><stop stop-color="#194764" stop-opacity=".65"/><stop offset="1" stop-color="#0d2944" stop-opacity="0"/></radialGradient></defs>
+<ellipse cx="320" cy="230" rx="320" ry="230" fill="url(#tint)"/>
+<rect x="4" y="12" width="630" height="440" fill="url(#dots)"/><g stroke-dasharray="2 6" opacity=".65"><circle cx="144" cy="214" r="94" fill="none" stroke="#527792" stroke-width="1"/></g><g stroke-dasharray="2 6" opacity=".65"><circle cx="327" cy="111" r="73" fill="none" stroke="#527792" stroke-width="1"/></g><g stroke-dasharray="2 6" opacity=".65"><circle cx="419" cy="290" r="73" fill="none" stroke="#527792" stroke-width="1"/></g><g stroke-dasharray="2 6" opacity=".65"><circle cx="257" cy="339" r="73" fill="none" stroke="#527792" stroke-width="1"/></g><g stroke-dasharray="2 6" opacity=".65"><circle cx="506" cy="166" r="73" fill="none" stroke="#527792" stroke-width="1"/></g><path d="M57 140L144 214" stroke="#54829D" stroke-width="1.45"/><path d="M64 284L144 214" stroke="#54829D" stroke-width="1.45"/><path d="M154 90L144 214" stroke="#54829D" stroke-width="1.45"/><path d="M154 90L327 111" stroke="#54829D" stroke-width="1.45"/><path d="M212 163L144 214" stroke="#54829D" stroke-width="1.45"/><path d="M212 163L327 111" stroke="#54829D" stroke-width="1.45"/><path d="M49 211L144 214" stroke="#54829D" stroke-width="1.45"/><path d="M112 340L144 214" stroke="#54829D" stroke-width="1.45"/><path d="M112 340L257 339" stroke="#54829D" stroke-width="1.45"/><path d="M171 401L257 339" stroke="#54829D" stroke-width="1.45"/><path d="M236 264L257 339" stroke="#54829D" stroke-width="1.45"/><path d="M236 264L144 214" stroke="#54829D" stroke-width="1.45"/><path d="M264 434L257 339" stroke="#54829D" stroke-width="1.45"/><path d="M338 397L257 339" stroke="#54829D" stroke-width="1.45"/><path d="M338 397L419 290" stroke="#54829D" stroke-width="1.45"/><path d="M433 399L419 290" stroke="#54829D" stroke-width="1.45"/><path d="M516 342L419 290" stroke="#54829D" stroke-width="1.45"/><path d="M567 250L419 290" stroke="#54829D" stroke-width="1.45"/><path d="M567 250L506 166" stroke="#54829D" stroke-width="1.45"/><path d="M601 132L506 166" stroke="#54829D" stroke-width="1.45"/><path d="M540 58L506 166" stroke="#54829D" stroke-width="1.45"/><path d="M415 59L327 111" stroke="#54829D" stroke-width="1.45"/><path d="M415 59L506 166" stroke="#54829D" stroke-width="1.45"/><path d="M294 31L327 111" stroke="#54829D" stroke-width="1.45"/><path d="M213 61L327 111" stroke="#54829D" stroke-width="1.45"/><path d="M333 215L419 290" stroke="#54829D" stroke-width="1.45"/><path d="M333 215L327 111" stroke="#54829D" stroke-width="1.45"/><path d="M457 216L419 290" stroke="#54829D" stroke-width="1.45"/><path d="M457 216L506 166" stroke="#54829D" stroke-width="1.45"/><path d="M391 169L327 111" stroke="#54829D" stroke-width="1.45"/><path d="M391 169L506 166" stroke="#54829D" stroke-width="1.45"/><path d="M144 214L327 111" stroke="#0397FC" stroke-width="2.4"/><path d="M144 214L257 339" stroke="#0397FC" stroke-width="2.4"/><path d="M257 339L419 290" stroke="#0397FC" stroke-width="2.4"/><path d="M419 290L506 166" stroke="#0397FC" stroke-width="2.4"/><path d="M506 166L327 111" stroke="#0397FC" stroke-width="2.4"/><path d="M327 111L419 290" stroke="#0397FC" stroke-width="2.4"/><path d="M327 111L257 339" stroke="#0397FC" stroke-width="2.4"/><path d="M144 214L419 290" stroke="#0397FC" stroke-width="2.4"/><circle cx="57" cy="140" r="7" fill="#081626" stroke="#c6e7ff" stroke-width="2.5"/><circle cx="57" cy="140" r="2.4" fill="#c6e7ff" stroke="none" stroke-width="1"/><circle cx="64" cy="284" r="7" fill="#081626" stroke="#c6e7ff" stroke-width="2.5"/><circle cx="64" cy="284" r="2.4" fill="#c6e7ff" stroke="none" stroke-width="1"/><circle cx="154" cy="90" r="7" fill="#081626" stroke="#c6e7ff" stroke-width="2.5"/><circle cx="154" cy="90" r="2.4" fill="#c6e7ff" stroke="none" stroke-width="1"/><circle cx="212" cy="163" r="7" fill="#081626" stroke="#c6e7ff" stroke-width="2.5"/><circle cx="212" cy="163" r="2.4" fill="#c6e7ff" stroke="none" stroke-width="1"/><circle cx="49" cy="211" r="7" fill="#081626" stroke="#c6e7ff" stroke-width="2.5"/><circle cx="49" cy="211" r="2.4" fill="#c6e7ff" stroke="none" stroke-width="1"/><circle cx="112" cy="340" r="7" fill="#081626" stroke="#c6e7ff" stroke-width="2.5"/><circle cx="112" cy="340" r="2.4" fill="#c6e7ff" stroke="none" stroke-width="1"/><circle cx="171" cy="401" r="7" fill="#081626" stroke="#c6e7ff" stroke-width="2.5"/><circle cx="171" cy="401" r="2.4" fill="#c6e7ff" stroke="none" stroke-width="1"/><circle cx="236" cy="264" r="7" fill="#081626" stroke="#c6e7ff" stroke-width="2.5"/><circle cx="236" cy="264" r="2.4" fill="#c6e7ff" stroke="none" stroke-width="1"/><circle cx="264" cy="434" r="7" fill="#081626" stroke="#c6e7ff" stroke-width="2.5"/><circle cx="264" cy="434" r="2.4" fill="#c6e7ff" stroke="none" stroke-width="1"/><circle cx="338" cy="397" r="7" fill="#081626" stroke="#c6e7ff" stroke-width="2.5"/><circle cx="338" cy="397" r="2.4" fill="#c6e7ff" stroke="none" stroke-width="1"/><circle cx="433" cy="399" r="7" fill="#081626" stroke="#c6e7ff" stroke-width="2.5"/><circle cx="433" cy="399" r="2.4" fill="#c6e7ff" stroke="none" stroke-width="1"/><circle cx="516" cy="342" r="7" fill="#081626" stroke="#c6e7ff" stroke-width="2.5"/><circle cx="516" cy="342" r="2.4" fill="#c6e7ff" stroke="none" stroke-width="1"/><circle cx="567" cy="250" r="7" fill="#081626" stroke="#c6e7ff" stroke-width="2.5"/><circle cx="567" cy="250" r="2.4" fill="#c6e7ff" stroke="none" stroke-width="1"/><circle cx="601" cy="132" r="7" fill="#081626" stroke="#c6e7ff" stroke-width="2.5"/><circle cx="601" cy="132" r="2.4" fill="#c6e7ff" stroke="none" stroke-width="1"/><circle cx="540" cy="58" r="7" fill="#081626" stroke="#c6e7ff" stroke-width="2.5"/><circle cx="540" cy="58" r="2.4" fill="#c6e7ff" stroke="none" stroke-width="1"/><circle cx="415" cy="59" r="7" fill="#081626" stroke="#c6e7ff" stroke-width="2.5"/><circle cx="415" cy="59" r="2.4" fill="#c6e7ff" stroke="none" stroke-width="1"/><circle cx="294" cy="31" r="7" fill="#081626" stroke="#c6e7ff" stroke-width="2.5"/><circle cx="294" cy="31" r="2.4" fill="#c6e7ff" stroke="none" stroke-width="1"/><circle cx="213" cy="61" r="7" fill="#081626" stroke="#c6e7ff" stroke-width="2.5"/><circle cx="213" cy="61" r="2.4" fill="#c6e7ff" stroke="none" stroke-width="1"/><circle cx="333" cy="215" r="7" fill="#081626" stroke="#c6e7ff" stroke-width="2.5"/><circle cx="333" cy="215" r="2.4" fill="#c6e7ff" stroke="none" stroke-width="1"/><circle cx="457" cy="216" r="7" fill="#081626" stroke="#c6e7ff" stroke-width="2.5"/><circle cx="457" cy="216" r="2.4" fill="#c6e7ff" stroke="none" stroke-width="1"/><circle cx="391" cy="169" r="7" fill="#081626" stroke="#c6e7ff" stroke-width="2.5"/><circle cx="391" cy="169" r="2.4" fill="#c6e7ff" stroke="none" stroke-width="1"/><circle opacity=".09" cx="144" cy="214" r="31" fill="#00CDFE" stroke="none" stroke-width="1"/><circle cx="144" cy="214" r="19" fill="#081626" stroke="#00CDFE" stroke-width="2"/><g transform="translate(144 214)"><circle cy="-7.2" r="5.1" fill="#B3EBFF"/><circle cx="-7.2" r="5.1" fill="#00CDFE"/><circle cx="7.2" r="5.1" fill="#0397FC"/><circle cy="7.2" r="5.1" fill="#00B2FF"/></g><circle opacity=".09" cx="327" cy="111" r="31" fill="#00CDFE" stroke="none" stroke-width="1"/><circle cx="327" cy="111" r="19" fill="#081626" stroke="#00CDFE" stroke-width="2"/><g transform="translate(327 111)"><circle cy="-7.2" r="5.1" fill="#B3EBFF"/><circle cx="-7.2" r="5.1" fill="#00CDFE"/><circle cx="7.2" r="5.1" fill="#0397FC"/><circle cy="7.2" r="5.1" fill="#00B2FF"/></g><circle opacity=".09" cx="419" cy="290" r="31" fill="#00CDFE" stroke="none" stroke-width="1"/><circle cx="419" cy="290" r="19" fill="#081626" stroke="#00CDFE" stroke-width="2"/><g transform="translate(419 290)"><circle cy="-7.2" r="5.1" fill="#B3EBFF"/><circle cx="-7.2" r="5.1" fill="#00CDFE"/><circle cx="7.2" r="5.1" fill="#0397FC"/><circle cy="7.2" r="5.1" fill="#00B2FF"/></g><circle opacity=".09" cx="257" cy="339" r="31" fill="#00CDFE" stroke="none" stroke-width="1"/><circle cx="257" cy="339" r="19" fill="#081626" stroke="#00CDFE" stroke-width="2"/><g transform="translate(257 339)"><circle cy="-7.2" r="5.1" fill="#B3EBFF"/><circle cx="-7.2" r="5.1" fill="#00CDFE"/><circle cx="7.2" r="5.1" fill="#0397FC"/><circle cy="7.2" r="5.1" fill="#00B2FF"/></g><circle opacity=".09" cx="506" cy="166" r="31" fill="#00CDFE" stroke="none" stroke-width="1"/><circle cx="506" cy="166" r="19" fill="#081626" stroke="#00CDFE" stroke-width="2"/><g transform="translate(506 166)"><circle cy="-7.2" r="5.1" fill="#B3EBFF"/><circle cx="-7.2" r="5.1" fill="#00CDFE"/><circle cx="7.2" r="5.1" fill="#0397FC"/><circle cy="7.2" r="5.1" fill="#00B2FF"/></g><g stroke="#6687a1" stroke-width="1.5" fill="none"><path d="M12 30V18H24 M616 18H628V30 M12 430V442H24 M616 442H628V430"/></g></svg>
+<figcaption>G2 topology <span>Hub</span><span>Leaf</span></figcaption>
+</figure>
+</div>
+</div>
+<section class="wrap" id="projects" aria-labelledby="projects-title">
+<h2 id="projects-title">Active projects</h2>
+<div class="projects">
+<article class="project"><h3>Shareaza fork</h3><p>Unofficial, maintained Windows builds of Shareaza, the original Gnutella2 client. For Windows 10 and later.</p><div class="go"><a href="https://github.com/gnutella2-community/Shareaza/releases/latest">Download</a><a href="https://github.com/gnutella2-community/Shareaza" aria-label="Shareaza fork: source and issues">Source and issues</a></div></article>
+<article class="project"><h3>gwc-edge</h3><p>An open-source web cache that gives Gnutella2 clients their first hubs, with optional support for classic Gnutella (G1).</p><div class="go"><a href="http://gwc-edge.net/">See it running</a><a href="https://github.com/gnutella2-community/gwc-edge" aria-label="gwc-edge: source and issues">Source and issues</a></div></article>
+<article class="project"><h3>Protocol Reference</h3><p>A working draft that describes Gnutella2 packets for people who write or maintain a client, with the evidence for each claim. It covers a small part of the protocol so far and claims no authority over any client.</p><div class="go"><a href="https://gnutella2-community.github.io/gnutella2-spec/">Read the draft</a><a href="https://github.com/gnutella2-community/gnutella2-spec" aria-label="Protocol Reference: source and issues">Source and issues</a></div></article>
+</div>
+<div class="about"><p>These projects take issues and pull requests, and help is welcome. <a href="https://github.com/Prev-I">Prev-I</a> is currently the sole organization owner and maintainer. To report a security problem, follow the project’s security policy instead of opening an issue.</p>
+<p>This site does not represent the Gnutella2 network, the original Shareaza project or the authors of the archived projects. It does not define an official Gnutella2 standard.</p></div>
+</section>
+<section class="wrap" id="archive" aria-labelledby="archive-title">
+<div class="title"><h2 id="archive-title">Source archive</h2>
+<div class="filters" role="group" aria-label="Filter by project type" hidden>
+<button data-filter="all" aria-pressed="true">All 20</button>
+<button data-filter="client" aria-pressed="false">Clients</button>
+<button data-filter="library" aria-pressed="false">Libraries</button>
+<button data-filter="discovery" aria-pressed="false">Discovery</button>
+</div></div>
+<p class="intro" aria-live="polite">Read-only copies of older Gnutella2 (G2) and related projects, kept so their code survives.</p>
+<div id="repos">
+<a class="row" data-kind="client" href="https://github.com/gnutella2-community/sharelin"><span class="index">01</span><strong>Sharelin</strong><span class="desc">A Linux leaf client that connects to G2 hubs.</span><span class="tag">client</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.8" fill="none"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+<a class="row" data-kind="discovery" href="https://github.com/gnutella2-community/beaconcache"><span class="index">02</span><strong>Beacon Cache</strong><span class="desc">A PHP web cache that helps clients find their first peers.</span><span class="tag">discovery</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.8" fill="none"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+<a class="row" data-kind="discovery" href="https://github.com/gnutella2-community/gwebcache-original"><span class="index">03</span><strong>GWebCache in Perl</strong><span class="desc">The original Gnutella web cache, recovered from the Internet Archive.</span><span class="tag">discovery</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.8" fill="none"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+<a class="row" data-kind="client" href="https://github.com/gnutella2-community/Envy"><span class="index">04</span><strong>Envy</strong><span class="desc">A multi-network file sharing client descended from Shareaza.</span><span class="tag">client</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.8" fill="none"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+<a class="row" data-kind="client" href="https://github.com/gnutella2-community/adagio"><span class="index">05</span><strong>Adagio</strong><span class="desc">A Gnutella2 leaf implementation written in Ada.</span><span class="tag">client</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.8" fill="none"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+<a class="row" data-kind="client" href="https://github.com/gnutella2-community/Quazaa"><span class="index">06</span><strong>Quazaa</strong><span class="desc">A cross-platform client project inspired by Shareaza.</span><span class="tag">client</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.8" fill="none"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+<a class="row" data-kind="client" href="https://github.com/gnutella2-community/peerproject"><span class="index">07</span><strong>PeerProject</strong><span class="desc">The Shareaza fork that later became Envy.</span><span class="tag">client</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.8" fill="none"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+<a class="row" data-kind="client" href="https://github.com/gnutella2-community/peerproject-svn"><span class="index">08</span><strong>PeerProject SVN</strong><span class="desc">PeerProject’s complete Subversion history from SourceForge, 2008 to 2016.</span><span class="tag">client</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.8" fill="none"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+<a class="row" data-kind="library" href="https://github.com/gnutella2-community/GnucDNA"><span class="index">09</span><strong>GnucDNA</strong><span class="desc">The network library behind Gnucleus, with code for classic Gnutella and Gnutella2.</span><span class="tag">library</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.8" fill="none"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+<a class="row" data-kind="client" href="https://github.com/gnutella2-community/Gnucleus"><span class="index">10</span><strong>Gnucleus</strong><span class="desc">A Windows client built on GnucDNA.</span><span class="tag">client</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.8" fill="none"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+<a class="row" data-kind="library" href="https://github.com/gnutella2-community/g2wire"><span class="index">11</span><strong>G2Wire</strong><span class="desc">The surviving fragment of an early Java component for Gnutella2.</span><span class="tag">library</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.8" fill="none"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+<a class="row" data-kind="library" href="https://github.com/gnutella2-community/thetreehouse"><span class="index">12</span><strong>The Treehouse</strong><span class="desc">A Java implementation of the Gnutella2 protocol.</span><span class="tag">library</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.8" fill="none"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+<a class="row" data-kind="discovery" href="https://github.com/gnutella2-community/cachechu"><span class="index">13</span><strong>Cachechu</strong><span class="desc">A web cache specifically for the G2 network.</span><span class="tag">discovery</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.8" fill="none"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+<a class="row" data-kind="discovery" href="https://github.com/gnutella2-community/cpcd"><span class="index">14</span><strong>cpcd</strong><span class="desc">The CryptNET Peer Cache Daemon, with web and UDP host caches.</span><span class="tag">discovery</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.8" fill="none"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+<a class="row" data-kind="discovery" href="https://github.com/gnutella2-community/dkac"><span class="index">15</span><strong>DKAC</strong><span class="desc">A PHP implementation of the GWC2 web cache protocol.</span><span class="tag">discovery</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.8" fill="none"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+<a class="row" data-kind="discovery" href="https://github.com/gnutella2-community/gwc"><span class="index">16</span><strong>GhostWhiteCrab</strong><span class="desc">The gtk-gnutella project’s web cache.</span><span class="tag">discovery</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.8" fill="none"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+<a class="row" data-kind="discovery" href="https://github.com/gnutella2-community/gwcii"><span class="index">17</span><strong>PHPGnuCacheII</strong><span class="desc">A PHP web cache for both Gnutella and Gnutella2.</span><span class="tag">discovery</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.8" fill="none"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+<a class="row" data-kind="discovery" href="https://github.com/gnutella2-community/skulls"><span class="index">18</span><strong>Skulls</strong><span class="desc">A PHP web cache that serves several networks.</span><span class="tag">discovery</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.8" fill="none"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+<a class="row" data-kind="discovery" href="https://github.com/gnutella2-community/GWebCache"><span class="index">19</span><strong>GWebCache in Java</strong><span class="desc">A Java servlet that runs a peer discovery cache.</span><span class="tag">discovery</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.8" fill="none"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+<a class="row" data-kind="client" href="https://github.com/gnutella2-community/dcplusplus"><span class="index">20</span><strong>DC++</strong><span class="desc">A Direct Connect client, for comparison with G2 clients. Still developed on SourceForge; this copy may be behind.</span><span class="tag">client</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.8" fill="none"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+</div>
+</section>
+<section class="notes" id="compare" aria-labelledby="compare-title">
+<div class="wrap"><h2 id="compare-title">Compare clients</h2>
+<div><p>How does a client identify itself? Pick a revision of Sharelin and one of Envy. In each, find the four-letter vendor code that the client defines and the code that writes it into a packet. Compare what you find with the <a class="inline" href="https://gnutella2-community.github.io/gnutella2-spec/identifiers/vendors.html">vendor codes</a> in the Protocol Reference. Save links to the relevant lines and keep test results separate from what you infer from the code.</p><p>The archives accept no issues or pull requests: report what you find to the project that maintains the client or, for a difference in Gnutella2 behavior, open an issue in the <a class="inline" href="https://github.com/gnutella2-community/gnutella2-spec/issues">Protocol Reference</a>. If a difference looks like a security problem, don’t post it publicly. Report it privately to the project that maintains the client or, if you can’t reach it, as the Protocol Reference’s <a class="inline" href="https://github.com/gnutella2-community/gnutella2-spec/blob/main/SECURITY.md">security policy</a> describes.</p>
+<a href="https://web.archive.org/web/20221216091300/https://g2.doxu.org/wiki/Node_Types_and_Responsibilities">Read about hubs and leaves in the G2 wiki ↗</a></div></div>
+</section>
+</main>
+<footer class="wrap end"><p>Archived projects keep their original authors’ credit and licenses.</p><a href="#top">Back to top ↑</a></footer>
+<script>
+const filters = document.querySelector('.filters');
+const items = document.querySelectorAll('.row');
+const intro = document.querySelector('.intro');
+const introText = intro.textContent;
+filters.hidden = false;
+for (const button of filters.querySelectorAll('button')) {
+  button.addEventListener('click', () => {
+    const filter = button.dataset.filter;
+    const count = [...items].filter(item => filter === 'all' || item.dataset.kind === filter).length;
+    intro.textContent = filter === 'all' ? introText : count + ' read-only repositories on GitHub.';
+    for (const other of filters.querySelectorAll('button')) other.setAttribute('aria-pressed', String(other === button));
+    for (const item of items) item.hidden = filter !== 'all' && item.dataset.kind !== filter;
+  });
+}
+</script>
+</body>
+</html>
